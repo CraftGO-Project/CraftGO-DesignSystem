@@ -1,0 +1,58 @@
+/* CraftGO 화면 색과 모양 값 (DESIGN.md 3·4절). 패널 안의 모듈 화면에는 이미 들어 있으니,
+   패널 밖에서 시안이나 문서를 만들 때만 불러옵니다. */
+:root {
+  color-scheme: light dark;
+  --bg: #f5f5f7;
+  --panel: #ffffff;
+  --line: #e3e3e8;
+  --hair: rgba(60, 60, 67, .16);
+  --text: #1d1d1f;
+  --muted: #6e6e73;
+  --accent: #007aff;
+  --accent-soft: #e6f0ff;
+  --accent-ring: rgba(0, 122, 255, .32);
+  --ok: #248a3d;
+  --ok-soft: #e4f6e8;
+  --warn: #b25000;
+  --warn-soft: #fff1de;
+  --bad: #d70015;
+  --bad-soft: #ffe9e8;
+  --fill: rgba(120, 120, 128, .12);
+  --fill-2: rgba(120, 120, 128, .2);
+  --switch-off: #e9e9eb;
+  --switch-on: #34c759;
+  --material: rgba(255, 255, 255, .9);
+  --radius: 12px;
+  --radius-lg: 14px;
+  --shadow: 0 0 0 .5px rgba(0, 0, 0, .06), 0 1px 2px rgba(0, 0, 0, .05);
+  --shadow-lift: 0 0 0 .5px rgba(0, 0, 0, .06), 0 4px 14px rgba(0, 0, 0, .08);
+  --shadow-sheet: 0 0 0 .5px rgba(0, 0, 0, .1), 0 24px 60px rgba(0, 0, 0, .22);
+  --ease: cubic-bezier(.2, .8, .2, 1);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161617;
+    --panel: #1f1f21;
+    --line: #343437;
+    --hair: rgba(84, 84, 88, .6);
+    --text: #f5f5f7;
+    --muted: #98989d;
+    --accent: #0a84ff;
+    --accent-soft: #10263f;
+    --accent-ring: rgba(10, 132, 255, .45);
+    --ok: #30d158;
+    --ok-soft: #12301b;
+    --warn: #ff9f0a;
+    --warn-soft: #3a2709;
+    --bad: #ff453a;
+    --bad-soft: #3a1513;
+    --fill: rgba(118, 118, 128, .24);
+    --fill-2: rgba(118, 118, 128, .34);
+    --switch-off: #39393d;
+    --switch-on: #30d158;
+    --material: rgba(44, 44, 46, .92);
+    --shadow: 0 0 0 .5px rgba(255, 255, 255, .06), 0 1px 2px rgba(0, 0, 0, .3);
+    --shadow-lift: 0 0 0 .5px rgba(255, 255, 255, .08), 0 6px 18px rgba(0, 0, 0, .45);
+    --shadow-sheet: 0 0 0 .5px rgba(255, 255, 255, .1), 0 24px 60px rgba(0, 0, 0, .6);
+  }
+}

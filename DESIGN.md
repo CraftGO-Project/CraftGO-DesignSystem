@@ -1,7 +1,7 @@
 # CraftGO 화면 디자인 가이드
 
 모듈의 웹패널 화면을 만들기 전에 읽습니다. 사람과 AI 코딩 도구가 같은 기준으로 만들어, 어느 모듈을 열어도 한 제품처럼 보이게 하는 것이 목적입니다.
-화면을 여는 방법과 쓸 수 있는 함수의 자세한 설명은 [coremodule-guide](https://github.com/CraftGO-Project/CraftGO-CoreServer/blob/main/docs/coremodule-guide.md)의 "모듈 화면"에 있습니다.
+화면을 여는 방법과 쓸 수 있는 함수의 자세한 설명은 [coremodule-guide](https://github.com/CraftGO-Project/CraftGO-CoreServer/blob/main/docs/coremodule-guide.md)의 "모듈 화면"에 있습니다(비공개 레포라 조직에 초대된 개발자만 열 수 있습니다).
 
 ## 1. 먼저 지킬 것
 
